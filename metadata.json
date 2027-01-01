@@ -1,0 +1,6 @@
+{
+  "name": "MyEQ",
+  "description": "Professional Android equalizer with DynamicsProcessing, anti-clipping auto preamp, parametric and graphic EQ, dynamics, AutoEq import, and per-output presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

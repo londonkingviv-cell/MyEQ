@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyEQ</string>
+    <string name="app_tagline">Pro Audio DSP</string>
+
+    <!-- Navigation -->
+    <string name="nav_eq">EQ</string>
+    <string name="nav_dynamics">Dynamics</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_engine">Engine</string>
+
+    <!-- Common Actions -->
+    <string name="action_ab_hold">HOLD A/B</string>
+    <string name="action_ab_flat">FLAT BYPASS</string>
+    <string name="action_power">EQ Power</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_save">Save</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_export">Export</string>
+    <string name="action_import">Import</string>
+    <string name="action_close">Close</string>
+    <string name="action_add_band">Add Band</string>
+    <string name="action_remove_band">Remove Band</string>
+    <string name="action_refresh">Refresh</string>
+
+    <!-- Engine & Status -->
+    <string name="engine_dynamics_processing">DynamicsProcessing</string>
+    <string name="engine_legacy_fallback">Legacy Fallback</string>
+    <string name="engine_idle">Standby</string>
+    <string name="engine_notification_channel">MyEQ Audio Engine</string>
+    <string name="engine_notification_title">MyEQ Active</string>
+    <string name="engine_notification_text">Processing audio with anti-clipping protection</string>
+
+    <!-- Output Devices -->
+    <string name="output_speaker">Phone Speaker</string>
+    <string name="output_wired">Wired</string>
+    <string name="output_bluetooth">Bluetooth</string>
+    <string name="output_usb_dac">USB DAC</string>
+
+    <!-- Presets -->
+    <string name="preset_import_autoeq">Import AutoEq</string>
+    <string name="preset_import_file">Import File</string>
+    <string name="preset_export_file">Export File</string>
+    <string name="preset_save_custom">Save Preset</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_eq_curve_graph">Interactive frequency response curve showing combined EQ and automatic preamp</string>
+    <string name="cd_output_device">Active audio output device</string>
+    <string name="cd_power_toggle">Toggle equalizer master power</string>
+    <string name="cd_ab_compare">Hold to compare flat original sound with active EQ</string>
+    <string name="cd_band_reset">Reset band gain to zero decibels</string>
+    <string name="cd_delete_preset">Delete custom preset</string>
+    <string name="cd_export_preset">Export preset to file</string>
+</resources>
